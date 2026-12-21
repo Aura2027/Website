@@ -16,18 +16,19 @@ const KIET = "KIET Group of Institutions (Deemed University), Ghaziabad";
 
 export const committeeGroups: CommitteeGroup[] = [
   {
-    id: "patron-in-chief",
-    title: "Patron-in-Chief",
+    id: "patron",
+    title: "Patron",
     members: [
       {
         name: "Prof. Yogesh Singh",
+        role: "Vice Chancellor",
         affiliation: "University of Delhi",
       },
     ],
   },
   {
     id: "patrons",
-    title: "Patrons",
+    title: "Co-Patrons",
     members: [
       {
         name: "Prof. Sanjeev Singh",
@@ -41,14 +42,6 @@ export const committeeGroups: CommitteeGroup[] = [
         name: "Prof. Bijaya Ketan Panigrahi",
         affiliation: "IIT Delhi",
       },
-    ],
-  },
-  {
-    id: "co-patron",
-    title: "Co-Patron",
-    members: [
-      { name: "Prof. Vanita Jain", affiliation: FOT },
-      { name: "Prof. Prerna Gaur", affiliation: "NSUT, Delhi" },
     ],
   },
   {
@@ -81,7 +74,9 @@ export const committeeGroups: CommitteeGroup[] = [
     id: "program-chairs",
     title: "Program Chairs",
     members: [
+      { name: "Prof. Vanita Jain", affiliation: FOT },
       { name: "Prof. Manu Wardhan", affiliation: FOT },
+      { name: "Prof. Prerna Gaur", affiliation: "NSUT, Delhi" },
       { name: "Prof. Shailendra", affiliation: "IIT Bhilai" },
       { name: "Prof. Arjun Tyagi", affiliation: FOT },
       { name: "Prof. Ranjeet Singh", affiliation: FOT },

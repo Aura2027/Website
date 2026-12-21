@@ -20,7 +20,7 @@ const heroDates = importantDates.filter((m) =>
 );
 
 const patrons = committeeGroups
-  .filter((g) => ["patron-in-chief", "patrons", "co-patron"].includes(g.id))
+  .filter((g) => ["patron", "patrons"].includes(g.id))
   .flatMap((g) => g.members)
   .slice(0, 4);
 
